@@ -1,0 +1,6 @@
+@ABCGateway_HostAddress = http://localhost:5089
+
+GET {{ABCGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

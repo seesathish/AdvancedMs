@@ -1,0 +1,1197 @@
+[
+  {
+    "name": "Secret",
+    "value": "HDHDUWWNJW77IOOSJSJSJSXJUSHFHFBCYSS",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:UpstreamPathTemplate",
+    "value": "/auth/login",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:UpstreamHttpMethod:0",
+    "value": "POST",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:DownstreamPathTemplate",
+    "value": "/api/token/login",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:0:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:UpstreamPathTemplate",
+    "value": "/auth/refresh-token",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:UpstreamHttpMethod:0",
+    "value": "POST",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:DownstreamPathTemplate",
+    "value": "/api/token/refresh-token",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:1:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:UpstreamPathTemplate",
+    "value": "/identity/users/register",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:UpstreamHttpMethod:0",
+    "value": "POST",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:DownstreamPathTemplate",
+    "value": "/api/users/register",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:2:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:UpstreamPathTemplate",
+    "value": "/identity/users/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:DownstreamPathTemplate",
+    "value": "/api/users/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:3:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:UpstreamPathTemplate",
+    "value": "/identity/users/update",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:DownstreamPathTemplate",
+    "value": "/api/users",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:4:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:UpstreamPathTemplate",
+    "value": "/identity/users/change-password",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:DownstreamPathTemplate",
+    "value": "/api/users/change-password",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:5:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:UpstreamPathTemplate",
+    "value": "/identity/users/change-status",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:DownstreamPathTemplate",
+    "value": "/api/users/change-status",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:6:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:UpstreamPathTemplate",
+    "value": "/identity/users/update/user-roles",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:DownstreamPathTemplate",
+    "value": "/api/users/user-roles",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:7:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:UpstreamPathTemplate",
+    "value": "/identity/users/{userId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:DownstreamPathTemplate",
+    "value": "/api/users/{userId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:8:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:UpstreamPathTemplate",
+    "value": "/identity/users/roles/{userId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:DownstreamPathTemplate",
+    "value": "/api/users/roles/{userId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:9:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:UpstreamPathTemplate",
+    "value": "/identity/roles/add",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:UpstreamHttpMethod:0",
+    "value": "POST",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:DownstreamPathTemplate",
+    "value": "/api/roles",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:10:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:UpstreamPathTemplate",
+    "value": "/identity/roles/update",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:DownstreamPathTemplate",
+    "value": "/api/roles",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:11:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:UpstreamPathTemplate",
+    "value": "/identity/roles/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:DownstreamPathTemplate",
+    "value": "/api/roles/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:12:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:UpstreamPathTemplate",
+    "value": "/identity/roles/{roleId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:DownstreamPathTemplate",
+    "value": "/api/roles/{roleId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:13:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:UpstreamPathTemplate",
+    "value": "/identity/roles/permissions/{roleId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:DownstreamPathTemplate",
+    "value": "/api/roles/permissions/{roleId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:14:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:UpstreamPathTemplate",
+    "value": "/identity/roles/update-permissions",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:DownstreamPathTemplate",
+    "value": "/api/roles/update-permissions",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:15:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:UpstreamPathTemplate",
+    "value": "/identity/roles/delete/{roleId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:UpstreamHttpMethod:0",
+    "value": "DELETE",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:DownstreamPathTemplate",
+    "value": "/api/roles/{roleId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:DownstreamHostAndPorts:0:Host",
+    "value": "abc-identity-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:16:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:UpstreamPathTemplate",
+    "value": "/product/brands/add",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:UpstreamHttpMethod:0",
+    "value": "POST",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:DownstreamPathTemplate",
+    "value": "/api/brands/add",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:17:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:UpstreamPathTemplate",
+    "value": "/product/brands/update",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:DownstreamPathTemplate",
+    "value": "/api/brands",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:18:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:UpstreamPathTemplate",
+    "value": "/product/products/add",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:UpstreamHttpMethod:0",
+    "value": "POST",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:DownstreamPathTemplate",
+    "value": "/api/products/add",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:19:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:UpstreamPathTemplate",
+    "value": "/product/products/update",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:DownstreamPathTemplate",
+    "value": "/api/products",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:20:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:UpstreamPathTemplate",
+    "value": "/product/products/delete/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:UpstreamHttpMethod:0",
+    "value": "DELETE",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:DownstreamPathTemplate",
+    "value": "/api/products/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:21:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:UpstreamPathTemplate",
+    "value": "/product/products/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:DownstreamPathTemplate",
+    "value": "/api/products/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:22:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:UpstreamPathTemplate",
+    "value": "/product/products/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:DownstreamPathTemplate",
+    "value": "/api/products/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:DownstreamHostAndPorts:0:Host",
+    "value": "abc-product-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:23:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:UpstreamPathTemplate",
+    "value": "/inventory/items/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:DownstreamPathTemplate",
+    "value": "/api/inventoryitems/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:DownstreamHostAndPorts:0:Host",
+    "value": "abc-inventory-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:24:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:UpstreamPathTemplate",
+    "value": "/inventory/items/update",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:UpstreamHttpMethod:0",
+    "value": "PUT",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:DownstreamPathTemplate",
+    "value": "/api/inventoryitems",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:DownstreamHostAndPorts:0:Host",
+    "value": "abc-inventory-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:25:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:UpstreamPathTemplate",
+    "value": "/inventory/items/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:DownstreamPathTemplate",
+    "value": "/api/inventoryitems/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:DownstreamHostAndPorts:0:Host",
+    "value": "abc-inventory-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:26:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:UpstreamPathTemplate",
+    "value": "/inventory/items/product/{productId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:DownstreamPathTemplate",
+    "value": "/api/inventoryitems/product/{productId}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:DownstreamHostAndPorts:0:Host",
+    "value": "abc-inventory-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:27:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:UpstreamPathTemplate",
+    "value": "/inventory/items/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:UpstreamHttpMethod:0",
+    "value": "DELETE",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:DownstreamPathTemplate",
+    "value": "/api/inventoryitems/{id}",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:DownstreamHostAndPorts:0:Host",
+    "value": "abc-inventory-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:28:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:UpstreamPathTemplate",
+    "value": "/notifications/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:UpstreamHttpMethod:0",
+    "value": "GET",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:AuthenticationOptions:AuthenticationProviderKey",
+    "value": "Bearer",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:ForwardedHeaders:Authorization",
+    "value": "Authorization",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:DownstreamPathTemplate",
+    "value": "/api/notifications/all",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:DownstreamScheme",
+    "value": "https",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:DownstreamHostAndPorts:0:Host",
+    "value": "abc-notification-service.azurewebsites.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Routes:29:DownstreamHostAndPorts:0:Port",
+    "value": "443",
+    "slotSetting": false
+  }
+]
