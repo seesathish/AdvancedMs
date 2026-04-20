@@ -1,0 +1,75 @@
+
+Assignment 01 Instructions: Implementing CRUD Operations with CQRS, Validation, API Permissions, API Gateway config, and Postman Requests
+
+Objective:
+The goal of this assignment is for learners to practice implementing the CQRS (Command Query Responsibility Segregation) pattern, 
+input validation, API development, and integration testing using Postman. Additionally, learners will set up routing in an 
+API Gateway for the given operations.
+
+
+Requirements:
+
+1. CQRS Implementation:
+   - Implement the following operations using the CQRS pattern:
+     - DeleteAsync(int id): Delete a Brand record by ID.
+     - GetByIdAsync(int id): Retrieve a Brand record by ID.
+     - GetAllAsync(): Retrieve a list of all Brand records.
+
+   Command and Query Details:
+   - Commands:
+     - Create a DeleteBrandCommand with necessary properties and a handler to process deletion.
+   - Queries:
+     - Create a GetBrandByIdQuery and a GetAllBrandsQuery with handlers to handle data retrieval.
+
+2. Validation:
+   - Add validation for DeleteAsync(int id) operation using FluentValidation:
+     - Ensure brand with given id exists.
+
+3. API Controller Endpoints:
+   - Create endpoints in an API controller BrandsController:
+     - DELETE /api/brands/{id}: To delete a brand.
+     - GET /api/brands/{id}: To get a single brand by ID.
+     - GET /api/brands: To get a list of all brands.
+
+4. API Gateway Routing:
+   - Configure API Gateway routes to map to the above endpoints.
+     - Example Gateway Routes:
+       - /product/brands/{id} [DELETE] -> /api/brands/{id}
+       - /product/brands/{id} [GET] -> /api/brands/{id}
+       - /product/brands [GET] -> /api/brands
+
+5. Postman Requests:
+   - Create and document Postman requests for each endpoint:
+     - Include appropriate headers and sample request bodies (if needed).
+     - Test each endpoint and attach a screenshot of the response for each operation.
+     - Create a Postman collection and export it for submission.
+
+6. Submission Requirements:
+   - Provide the project source code of ProductService and API Gateway only via repository - GitHub preferred.
+   - Include screenshots of Postman tests.
+   - Submit the Postman collection export file.
+   - Provide the API Gateway configuration file.
+
+Evaluation Criteria:
+1. CQRS Implementation:
+   - Correct separation of commands and queries.
+   - Proper handler implementation.
+
+2. Validation:
+   - Accurate application of validation rules.
+   - Error handling for invalid input.
+
+3. API Design:
+   - Functionality of API endpoints.
+   - Clean and RESTful route structure.
+
+4. API Gateway:
+   - Correct routing configuration.
+
+5. Postman Testing:
+   - Properly formatted requests.
+   - Evidence of successful testing (screenshots).
+
+6. Code Quality:
+   - Adherence to clean coding practices.
+   - Clear and concise implementation.
